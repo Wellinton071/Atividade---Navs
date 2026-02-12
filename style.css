@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-sizing: border-box;
+
+}
+
+.principal{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    grid-template-rows: 150px auto auto 80px;
+    background-color: rgb(220, 198, 199);
+    height: 100vh;
+    border: 2px solid black;
+    grid-template-areas: 
+    "header header header header"
+    "nav_A  nav_B nav_C nav_D"
+    "main main main aside"
+    "footer footer footer footer";
+}
+
+.header{
+    grid-area: header;
+    border: 2px solid black;
+    background-color: rgb(173, 194, 202);
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.aside{
+    grid-area: aside;
+    border: 2px solid black;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.nav_A{
+    grid-area: nav_A;
+    border: 2px solid black;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav_B{
+    grid-area: nav_B;
+    border: 2px solid black;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav_C{
+    grid-area: nav_C;
+    border: 2px solid black;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.nav_D{
+    grid-area: nav_D;
+    border: 2px solid black;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.main{
+    grid-area: main;
+    border: 2px solid black;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.footer{
+    grid-area: footer;
+    border: 2px solid black;
+    text-align: center;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
